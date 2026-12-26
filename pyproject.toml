@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canada-us-stock-quotes"
+version = "1.0.0"
+description = "Provider-agnostic Canada (TSX/TSX Venture) and US stock quotes CLI, Python standard library only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["stocks", "tsx", "canada", "quotes", "market-data", "cli"]
+
+[project.scripts]
+canada-us-stock-quotes = "canada_us_stock_quotes.cli:main"
+
+[tool.setuptools]
+packages = ["canada_us_stock_quotes"]
